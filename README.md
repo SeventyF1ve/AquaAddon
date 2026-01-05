@@ -27,8 +27,9 @@ Este addon fue creado para resolver un problema común en servidores HCF/Practic
 ## 📦 Instalación
 
 1.  Asegúrate de tener **AquaCore** instalado en tu servidor.
-2.  Coloca el archivo `AquaAddon.jar` en tu carpeta `plugins`.
-3.  Reinicia el servidor.
+2.  descarga AquaAddon.jar del directorio **target** de este repositorio.
+3.  Coloca el archivo `AquaAddon.jar` en tu carpeta `plugins`.
+4.  Reinicia el servidor.
 
 ## 📝 Comandos Soportados
 El addon detecta automáticamente el uso de:
