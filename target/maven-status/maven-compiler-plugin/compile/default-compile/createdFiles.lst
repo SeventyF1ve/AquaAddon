@@ -1,0 +1,5 @@
+org\santy02\aquaaddon\events\FrozenChangeEvent.class
+org\santy02\aquaaddon\AquaAddon.class
+org\santy02\aquaaddon\listeners\FrozenCommandListener.class
+org\santy02\aquaaddon\managers\FrozenManager.class
+org\santy02\aquaaddon\util\Color.class
